@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Multi-Language Project</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>About This Project</h1>
+            <p class="subtitle">Multi-Language Sample Project Architecture</p>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>Project Overview</h2>
+                <p>This sample project demonstrates how multiple programming languages can coexist
+                   in a single repository, each handling different concerns:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Language</th>
+                            <th>Module</th>
+                            <th>Role</th>
+                            <th>Files</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>C</strong></td>
+                            <td>c-module/</td>
+                            <td>High-performance native math library</td>
+                            <td>mathlib.h, mathlib.c, main.c</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Java</strong></td>
+                            <td>java-module/</td>
+                            <td>Object-oriented backend service</td>
+                            <td>Calculator.java, MathService.java, Main.java</td>
+                        </tr>
+                        <tr>
+                            <td><strong>JavaScript</strong></td>
+                            <td>js-module/</td>
+                            <td>Node.js middleware & utilities</td>
+                            <td>calculator.js, utils.js, index.js</td>
+                        </tr>
+                        <tr>
+                            <td><strong>HTML/CSS/JS</strong></td>
+                            <td>web-frontend/</td>
+                            <td>Interactive web-based UI</td>
+                            <td>index.html, style.css, app.js</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="card">
+                <h2>Language Comparison</h2>
+                <p>Each module implements the same core algorithms (factorial, fibonacci, prime check)
+                   using idiomatic patterns for each language:</p>
+                <ul style="margin-top: 12px; padding-left: 24px;">
+                    <li><strong>C:</strong> Manual memory management, pointers, procedural style</li>
+                    <li><strong>Java:</strong> OOP with classes/packages, exception handling, streams</li>
+                    <li><strong>JavaScript:</strong> Prototype-based OOP, generators, functional patterns</li>
+                    <li><strong>HTML:</strong> Semantic markup, CSS Grid layout, DOM manipulation</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>How to Run</h2>
+                <div style="font-family: monospace; background: #f8f9fa; padding: 16px; border-radius: 8px; line-height: 2;">
+                    <strong># C Module</strong><br>
+                    cd c-module && make && make run<br><br>
+                    <strong># Java Module</strong><br>
+                    cd java-module && javac -d out src/com/sample/**/*.java && java -cp out com.sample.Main<br><br>
+                    <strong># JavaScript Module</strong><br>
+                    cd js-module && node index.js<br><br>
+                    <strong># Web Frontend</strong><br>
+                    open web-frontend/index.html
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p><a href="index.html">← Back to Calculator</a></p>
+            <p>Multi-Language Sample Project</p>
+        </footer>
+    </div>
+</body>
+</html>

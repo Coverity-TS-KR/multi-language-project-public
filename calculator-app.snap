@@ -1,0 +1,15 @@
+name: calculator-app
+version: '0.1'
+summary: Calculator CLI Application
+
+description: |
+  A simple calculator command-line application packaged as a snap for demonstration.
+base: core20
+confinement: strict
+apps:
+  calculator:
+    command: bin/calculator
+parts:
+  calculator:
+    plugin: dump
+    source: .

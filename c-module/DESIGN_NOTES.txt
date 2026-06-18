@@ -1,0 +1,30 @@
+C Module - Design Notes
+========================
+
+Architecture:
+  - Header-only public API (include/mathlib.h)
+  - Implementation in src/mathlib.c
+  - Demo driver in src/main.c
+
+Coding Conventions:
+  - C11 standard (-std=c11)
+  - All warnings enabled (-Wall -Wextra)
+  - Functions prefixed by category (array_, digit_, etc.)
+  - Static helper functions for internal use only
+
+Memory Management:
+  - No dynamic allocation (malloc/free) in current implementation
+  - All array operations work on caller-provided buffers
+  - Sort is in-place (quicksort variant)
+
+Performance Considerations:
+  - Iterative implementations preferred over recursive
+  - Factorial uses iterative loop (avoids stack overflow)
+  - Fibonacci uses O(n) iterative approach
+  - Prime check uses 6k±1 optimization
+
+Future Improvements:
+  - Add shared library build target (.so / .dylib)
+  - Implement JNI bridge for Java interop
+  - Add SIMD-optimized array operations
+  - Thread-safe versions of stateful functions

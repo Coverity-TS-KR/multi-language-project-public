@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Language Calculator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧮 Multi-Language Calculator</h1>
+            <p class="subtitle">C · Java · JavaScript · HTML Frontend</p>
+        </header>
+
+        <main>
+            <!-- Calculator Section -->
+            <section class="card" id="calculator-section">
+                <h2>Basic Calculator</h2>
+                <div class="calc-grid">
+                    <div class="input-group">
+                        <label for="num-a">Number A</label>
+                        <input type="number" id="num-a" value="10" step="any">
+                    </div>
+                    <div class="input-group">
+                        <label for="operation">Operation</label>
+                        <select id="operation">
+                            <option value="add">+ Add</option>
+                            <option value="subtract">− Subtract</option>
+                            <option value="multiply">× Multiply</option>
+                            <option value="divide">÷ Divide</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="num-b">Number B</label>
+                        <input type="number" id="num-b" value="5" step="any">
+                    </div>
+                    <button id="calc-btn" class="btn btn-primary" onclick="calculate()">Calculate</button>
+                </div>
+                <div class="result-box" id="calc-result">Result: —</div>
+            </section>
+
+            <!-- Advanced Operations Section -->
+            <section class="card" id="advanced-section">
+                <h2>Advanced Operations</h2>
+                <div class="advanced-grid">
+                    <div class="adv-item">
+                        <h3>Factorial</h3>
+                        <div class="inline-form">
+                            <input type="number" id="factorial-input" value="10" min="0" max="20">
+                            <button class="btn" onclick="calcFactorial()">Go</button>
+                        </div>
+                        <div class="result-box small" id="factorial-result">—</div>
+                    </div>
+                    <div class="adv-item">
+                        <h3>Fibonacci</h3>
+                        <div class="inline-form">
+                            <input type="number" id="fib-input" value="15" min="0" max="50">
+                            <button class="btn" onclick="calcFibonacci()">Go</button>
+                        </div>
+                        <div class="result-box small" id="fib-result">—</div>
+                    </div>
+                    <div class="adv-item">
+                        <h3>Prime Check</h3>
+                        <div class="inline-form">
+                            <input type="number" id="prime-input" value="97" min="1">
+                            <button class="btn" onclick="checkPrime()">Go</button>
+                        </div>
+                        <div class="result-box small" id="prime-result">—</div>
+                    </div>
+                    <div class="adv-item">
+                        <h3>Power</h3>
+                        <div class="inline-form">
+                            <input type="number" id="power-base" value="2" step="any" placeholder="base">
+                            <sup><input type="number" id="power-exp" value="10" placeholder="exp"></sup>
+                            <button class="btn" onclick="calcPower()">Go</button>
+                        </div>
+                        <div class="result-box small" id="power-result">—</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Prime Generator Section -->
+            <section class="card" id="prime-gen-section">
+                <h2>Prime Number Generator</h2>
+                <div class="inline-form">
+                    <label>Generate primes up to:</label>
+                    <input type="number" id="prime-limit" value="100" min="2" max="10000">
+                    <button class="btn btn-primary" onclick="generatePrimes()">Generate</button>
+                </div>
+                <div class="result-box scrollable" id="prime-gen-result">—</div>
+            </section>
+
+            <!-- History Section -->
+            <section class="card" id="history-section">
+                <h2>Calculation History</h2>
+                <button class="btn btn-danger" onclick="clearHistory()">Clear History</button>
+                <table id="history-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Operation</th>
+                            <th>Result</th>
+                            <th>Time</th>
+                        </tr>
+                    </thead>
+                    <tbody id="history-body">
+                        <tr><td colspan="4" class="empty">No calculations yet</td></tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+        <footer>
+            <p>Multi-Language Sample Project &mdash; C | Java | JavaScript | HTML</p>
+        </footer>
+    </div>
+
+    <script src="js/calculator.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

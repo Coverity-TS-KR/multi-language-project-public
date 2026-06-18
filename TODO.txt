@@ -1,0 +1,20 @@
+TODO List - Multi-Language Sample Project
+==========================================
+
+[DONE] Set up project structure
+[DONE] Implement C math library (mathlib.h / mathlib.c)
+[DONE] Implement Java calculator service
+[DONE] Implement JavaScript Node.js module
+[DONE] Create HTML/CSS frontend
+[DONE] Add unit tests for JS module
+
+[ ] Add Python module for data visualization
+[ ] Implement REST API in Java (Spring Boot)
+[ ] Add WebSocket support for real-time calculation
+[ ] Create Docker containers for each module
+[ ] Set up CI/CD pipeline (GitHub Actions)
+[ ] Add more comprehensive test coverage
+[ ] Implement logging across all modules
+[ ] Add internationalization (i18n) support
+[ ] Write API documentation (OpenAPI/Swagger)
+[ ] Performance benchmarking across languages

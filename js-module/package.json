@@ -1,0 +1,12 @@
+{
+  "name": "js-math-module",
+  "version": "1.0.0",
+  "description": "JavaScript math utilities and middleware",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/test.js"
+  },
+  "keywords": ["math", "calculator", "sample"],
+  "license": "MIT"
+}
